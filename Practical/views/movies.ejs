@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies</title>
+</head>
+<body>
+    <div>
+        <h3>Here are some good Movies</h3>
+        <% for(let i = 0; i < movies.length; i++) { %>
+            <h4><%= movies[i].name %></h4>
+            <p>Actor: <%= movies[i].actor %></p>
+            <p>Rating: <%= movies[i].rating %></p>
+            <a href="/edit/<%= i %>">Edit movie</a>
+            <br>
+            <a href="/delete/<%= i %>">Delete movie</a>
+            <hr>
+        <% } %>
+        <a href="/moviesnew">Add New Movie</a>
+        <br>
+        <a href="/">Go back home</a>
+    </div>
+</body>
+</html>

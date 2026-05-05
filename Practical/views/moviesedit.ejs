@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Movie</title>
+</head>
+<body>
+    <h1>Edit Movie</h1>
+
+    <form action="/edit/<%= id %>" method="POST">
+        <label>Movie Name</label>
+        <input type="text" name="name" value="<%= movie.name %>">
+        <br>
+        <br>
+
+        <label>Actor</label>
+        <input type="text" name="actor" value="<%= movie.actor %>">
+        <br>
+        <br>
+
+        <label>Rating</label>
+        <input type="text" name="rating" value="<%= movie.rating %>">
+        <br>
+        <br>
+
+        <button type="submit">Update Movie</button>
+    </form>
+
+    <br>
+    <a href="/movies">Back to movies</a>
+</body>
+</html>
